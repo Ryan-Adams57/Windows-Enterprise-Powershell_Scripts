@@ -5,6 +5,10 @@ deployment (Microsoft Intune, SCCM, or GPO startup scripts) and for elevated
 interactive use. Every script is organization-neutral: tenant domains, account
 lists, and secrets are parameters, not hardcoded values.
 
+## Target environment
+
+Built for a Google Workspace managed Windows fleet on Lenovo hardware (Windows 10 and 11). Sign-in is through Google Credential Provider for Windows (GCPW), which is why account provisioning here is GCPW-based rather than Entra ID or Active Directory. The Lenovo cleanup script reflects the fleet's OEM; everything else is hardware-neutral.
+
 ## Conventions
 
 All scripts follow a consistent standard:
