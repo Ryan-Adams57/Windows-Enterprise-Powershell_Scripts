@@ -9,7 +9,7 @@ lists, and secrets are parameters, not hardcoded values.
 
 Built for a managed Windows fleet (Windows 10 and 11) that uses Google Credential Provider for Windows for interactive sign-in.
 
-## Conventions
+## Standards
 
 All scripts follow a consistent standard:
 
