@@ -7,7 +7,7 @@ lists, and secrets are parameters, not hardcoded values.
 
 ## Target environment
 
-Built for a Google Workspace managed Windows fleet on Lenovo hardware (Windows 10 and 11). Sign-in is through Google Credential Provider for Windows (GCPW), which is why account provisioning here is GCPW-based rather than Entra ID or Active Directory. The Lenovo cleanup script reflects the fleet's OEM; everything else is hardware-neutral.
+Built for a managed Windows fleet (Windows 10 and 11) that uses Google Credential Provider for Windows for interactive sign-in.
 
 ## Conventions
 
