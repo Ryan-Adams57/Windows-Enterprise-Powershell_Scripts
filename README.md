@@ -1,4 +1,4 @@
-# windows-enterprise-powershell
+# Windows Enterprise PowerShell Scripts
 
 A set of nine Windows 11 endpoint-management PowerShell scripts for enterprise
 deployment (Microsoft Intune, SCCM, or GPO startup scripts) and for elevated
