@@ -1,0 +1,18 @@
+# Logs
+*.log
+
+# Local secrets / config overrides (never commit tenant values)
+secrets.ps1
+*.secret.ps1
+config.local.ps1
+
+# MDM installer payloads (binaries are not part of this repo)
+Installers/
+*.exe
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
