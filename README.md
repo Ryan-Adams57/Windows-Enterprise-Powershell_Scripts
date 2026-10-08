@@ -5,7 +5,7 @@ deployment (Microsoft Intune, SCCM, or GPO startup scripts) and for elevated
 interactive use. Every script is organization-neutral: tenant domains, account
 lists, and secrets are parameters, not hardcoded values.
 
-## House standard
+## Conventions
 
 All scripts follow a consistent standard:
 
@@ -16,7 +16,7 @@ All scripts follow a consistent standard:
   elevation prompts, so unattended deployment is not broken)
 - `-WhatIf` support on scripts that change system state
 - `exit 0` on success, `exit 1` (or the underlying tool's code) on failure
-- No hardcoded credentials or tenant identifiers; all ASCII, no em dashes
+- No hardcoded credentials or tenant identifiers; ASCII-only source
 
 > These are managed-fleet / corporate tools. Several enforce policy or create
 > privileged accounts. Test on a pilot device before any fleet-wide rollout.
